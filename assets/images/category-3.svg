@@ -1,0 +1,137 @@
+<svg width="510" height="600" viewBox="0 0 510 600" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="beautyGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#ff9a9e;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#fecfef;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#fad0c4;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="lipstickGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#ff6b6b;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#ee5a52;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="510" height="600" fill="url(#beautyGradient)"/>
+  
+  <!-- Decorative Hearts -->
+  <g opacity="0.3">
+    <path d="M80 80 L90 70 L100 80 L90 90 Z" fill="white"/>
+    <path d="M400 120 L410 110 L420 120 L410 130 Z" fill="white"/>
+    <path d="M60 500 L70 490 L80 500 L70 510 Z" fill="white"/>
+    <path d="M420 450 L430 440 L440 450 L430 460 Z" fill="white"/>
+  </g>
+  
+  <!-- Makeup Mirror -->
+  <g transform="translate(180, 80)">
+    <!-- Mirror Frame -->
+    <ellipse cx="75" cy="75" rx="70" ry="60" fill="#2c3e50"/>
+    <ellipse cx="75" cy="75" rx="65" ry="55" fill="#34495e"/>
+    <ellipse cx="75" cy="75" rx="60" ry="50" fill="#1a1a1a"/>
+    
+    <!-- Mirror Reflection -->
+    <ellipse cx="75" cy="75" rx="55" ry="45" fill="#e3f2fd" opacity="0.8"/>
+    
+    <!-- Light Bulbs -->
+    <circle cx="30" cy="30" r="8" fill="#ffd700"/>
+    <circle cx="120" cy="30" r="8" fill="#ffd700"/>
+    <circle cx="30" cy="120" r="8" fill="#ffd700"/>
+    <circle cx="120" cy="120" r="8" fill="#ffd700"/>
+    
+    <!-- Light Rays -->
+    <g opacity="0.6">
+      <line x1="30" y1="22" x2="30" y2="10" stroke="#ffd700" stroke-width="2"/>
+      <line x1="120" y1="22" x2="120" y2="10" stroke="#ffd700" stroke-width="2"/>
+      <line x1="30" y1="128" x2="30" y2="140" stroke="#ffd700" stroke-width="2"/>
+      <line x1="120" y1="128" x2="120" y2="140" stroke="#ffd700" stroke-width="2"/>
+    </g>
+  </g>
+  
+  <!-- Lipstick -->
+  <g transform="translate(100, 250)">
+    <!-- Lipstick Tube -->
+    <rect x="0" y="20" width="25" height="60" rx="3" fill="#2c3e50"/>
+    <rect x="2" y="22" width="21" height="56" rx="2" fill="#34495e"/>
+    
+    <!-- Lipstick -->
+    <rect x="5" y="5" width="15" height="20" rx="2" fill="url(#lipstickGradient)"/>
+    <rect x="6" y="6" width="13" height="18" rx="1" fill="#ff4757"/>
+    
+    <!-- Cap -->
+    <rect x="-2" y="0" width="29" height="25" rx="4" fill="#2c3e50"/>
+    <rect x="0" y="2" width="25" height="21" rx="3" fill="#34495e"/>
+  </g>
+  
+  <!-- Perfume Bottle -->
+  <g transform="translate(300, 200)">
+    <!-- Bottle -->
+    <rect x="10" y="20" width="30" height="80" rx="5" fill="white" opacity="0.9"/>
+    <rect x="12" y="22" width="26" height="76" rx="3" fill="#e3f2fd"/>
+    
+    <!-- Perfume Liquid -->
+    <rect x="14" y="30" width="22" height="60" rx="2" fill="#ff6b6b" opacity="0.7"/>
+    
+    <!-- Sprayer -->
+    <rect x="20" y="10" width="10" height="15" rx="2" fill="#2c3e50"/>
+    <rect x="22" y="5" width="6" height="10" rx="1" fill="#34495e"/>
+    
+    <!-- Label -->
+    <rect x="15" y="40" width="20" height="15" fill="white" opacity="0.8"/>
+    <rect x="16" y="41" width="18" height="13" fill="#f8f9fa"/>
+  </g>
+  
+  <!-- Nail Polish -->
+  <g transform="translate(150, 400)">
+    <!-- Bottle 1 -->
+    <rect x="0" y="20" width="15" height="40" rx="2" fill="#ff6b6b"/>
+    <rect x="2" y="22" width="11" height="36" rx="1" fill="#ff4757"/>
+    <rect x="1" y="10" width="13" height="15" rx="2" fill="#2c3e50"/>
+    
+    <!-- Bottle 2 -->
+    <rect x="25" y="25" width="15" height="35" rx="2" fill="#ff9ff3"/>
+    <rect x="27" y="27" width="11" height="31" rx="1" fill="#ff6b9d"/>
+    <rect x="26" y="15" width="13" height="15" rx="2" fill="#2c3e50"/>
+    
+    <!-- Bottle 3 -->
+    <rect x="50" y="30" width="15" height="30" rx="2" fill="#54a0ff"/>
+    <rect x="52" y="32" width="11" height="26" rx="1" fill="#2e86de"/>
+    <rect x="51" y="20" width="13" height="15" rx="2" fill="#2c3e50"/>
+  </g>
+  
+  <!-- Makeup Brushes -->
+  <g transform="translate(350, 300)">
+    <!-- Brush 1 -->
+    <rect x="0" y="0" width="4" height="50" fill="#8d4e00"/>
+    <ellipse cx="2" cy="55" rx="8" ry="3" fill="#ff6b6b"/>
+    
+    <!-- Brush 2 -->
+    <rect x="15" y="5" width="4" height="45" fill="#8d4e00"/>
+    <ellipse cx="17" cy="55" rx="6" ry="2" fill="#ff9ff3"/>
+    
+    <!-- Brush 3 -->
+    <rect x="30" y="10" width="4" height="40" fill="#8d4e00"/>
+    <ellipse cx="32" cy="55" rx="7" ry="2" fill="#54a0ff"/>
+  </g>
+  
+  <!-- Face Cream -->
+  <g transform="translate(80, 350)">
+    <rect x="0" y="20" width="40" height="50" rx="5" fill="white" opacity="0.9"/>
+    <rect x="2" y="22" width="36" height="46" rx="3" fill="#f8f9fa"/>
+    <rect x="5" y="25" width="30" height="40" rx="2" fill="#ff6b6b" opacity="0.3"/>
+    <rect x="15" y="5" width="10" height="20" rx="2" fill="#2c3e50"/>
+    <rect x="17" y="7" width="6" height="16" rx="1" fill="#34495e"/>
+  </g>
+  
+  <!-- Floating Sparkles -->
+  <g opacity="0.7">
+    <circle cx="100" cy="150" r="3" fill="white"/>
+    <circle cx="400" cy="180" r="2" fill="white"/>
+    <circle cx="120" cy="500" r="4" fill="white"/>
+    <circle cx="380" cy="450" r="2" fill="white"/>
+  </g>
+  
+  <!-- Category Text -->
+  <text x="255" y="550" font-family="Arial, sans-serif" font-size="32" font-weight="bold" fill="white" text-anchor="middle" opacity="0.9">
+    Beauty &amp; Care
+  </text>
+</svg>

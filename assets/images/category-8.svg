@@ -1,0 +1,182 @@
+<svg width="510" height="600" viewBox="0 0 510 600" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="sportsGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#4facfe;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#00f2fe;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#4facfe;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="ballGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#ff6b6b;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#ee5a52;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="510" height="600" fill="url(#sportsGradient)"/>
+  
+  <!-- Decorative Sports Elements -->
+  <g opacity="0.2">
+    <circle cx="80" cy="80" r="20" fill="white"/>
+    <circle cx="420" cy="120" r="15" fill="white"/>
+    <circle cx="100" cy="500" r="25" fill="white"/>
+    <circle cx="400" cy="480" r="18" fill="white"/>
+  </g>
+  
+  <!-- Soccer Ball -->
+  <g transform="translate(200, 100)">
+    <circle cx="40" cy="40" r="35" fill="white"/>
+    <circle cx="40" cy="40" r="32" fill="#f8f9fa"/>
+    
+    <!-- Ball Pattern -->
+    <path d="M40 5 L55 20 L40 35 L25 20 Z" fill="#1a1a1a"/>
+    <path d="M40 5 L55 20 L40 35 L25 20 Z" fill="#1a1a1a" transform="rotate(120 40 40)"/>
+    <path d="M40 5 L55 20 L40 35 L25 20 Z" fill="#1a1a1a" transform="rotate(240 40 40)"/>
+    
+    <!-- Ball Details -->
+    <circle cx="40" cy="40" r="3" fill="#1a1a1a"/>
+  </g>
+  
+  <!-- Basketball -->
+  <g transform="translate(100, 200)">
+    <circle cx="30" cy="30" r="25" fill="#ff6b6b"/>
+    <circle cx="30" cy="30" r="22" fill="#ff8a80"/>
+    
+    <!-- Basketball Lines -->
+    <ellipse cx="30" cy="30" rx="22" ry="3" fill="#1a1a1a"/>
+    <ellipse cx="30" cy="30" rx="3" ry="22" fill="#1a1a1a"/>
+    <path d="M7 30 Q30 7 53 30" stroke="#1a1a1a" stroke-width="2" fill="none"/>
+    <path d="M7 30 Q30 53 53 30" stroke="#1a1a1a" stroke-width="2" fill="none"/>
+  </g>
+  
+  <!-- Tennis Racket -->
+  <g transform="translate(300, 150)">
+    <!-- Racket Head -->
+    <ellipse cx="30" cy="30" rx="25" ry="35" fill="white" opacity="0.9"/>
+    <ellipse cx="30" cy="30" rx="22" ry="32" fill="#f8f9fa"/>
+    
+    <!-- Strings -->
+    <line x1="5" y1="30" x2="55" y2="30" stroke="#1a1a1a" stroke-width="1"/>
+    <line x1="30" y1="5" x2="30" y2="55" stroke="#1a1a1a" stroke-width="1"/>
+    <line x1="10" y1="15" x2="50" y2="45" stroke="#1a1a1a" stroke-width="0.5"/>
+    <line x1="50" y1="15" x2="10" y2="45" stroke="#1a1a1a" stroke-width="0.5"/>
+    
+    <!-- Handle -->
+    <rect x="25" y="55" width="10" height="40" fill="#8d4e00"/>
+    <rect x="27" y="57" width="6" height="36" fill="#d2691e"/>
+  </g>
+  
+  <!-- Running Shoes -->
+  <g transform="translate(150, 300)">
+    <!-- Left Shoe -->
+    <path d="M0 20 Q0 10 15 10 L35 10 Q50 10 50 20 L50 40 Q50 50 35 50 L15 50 Q0 50 0 40 Z" fill="#2c3e50"/>
+    <path d="M5 25 Q5 15 15 15 L35 15 Q45 15 45 25 L45 35 Q45 45 35 45 L15 45 Q5 45 5 35 Z" fill="#34495e"/>
+    
+    <!-- Shoe Details -->
+    <rect x="10" y="15" width="30" height="5" fill="#ff6b6b"/>
+    <rect x="15" y="25" width="20" height="3" fill="#ff6b6b"/>
+    
+    <!-- Right Shoe -->
+    <path d="M60 20 Q60 10 75 10 L95 10 Q110 10 110 20 L110 40 Q110 50 95 50 L75 50 Q60 50 60 40 Z" fill="#2c3e50"/>
+    <path d="M65 25 Q65 15 75 15 L95 15 Q105 15 105 25 L105 35 Q105 45 95 45 L75 45 Q65 45 65 35 Z" fill="#34495e"/>
+    
+    <!-- Shoe Details -->
+    <rect x="70" y="15" width="30" height="5" fill="#ff6b6b"/>
+    <rect x="75" y="25" width="20" height="3" fill="#ff6b6b"/>
+  </g>
+  
+  <!-- Dumbbell -->
+  <g transform="translate(350, 250)">
+    <!-- Left Weight -->
+    <rect x="0" y="20" width="15" height="40" fill="#2c3e50"/>
+    <rect x="2" y="22" width="11" height="36" fill="#34495e"/>
+    
+    <!-- Bar -->
+    <rect x="15" y="35" width="30" height="10" fill="#8d4e00"/>
+    <rect x="17" y="37" width="26" height="6" fill="#d2691e"/>
+    
+    <!-- Right Weight -->
+    <rect x="45" y="20" width="15" height="40" fill="#2c3e50"/>
+    <rect x="47" y="22" width="11" height="36" fill="#34495e"/>
+  </g>
+  
+  <!-- Water Bottle -->
+  <g transform="translate(80, 400)">
+    <!-- Bottle -->
+    <rect x="0" y="20" width="25" height="60" rx="3" fill="white" opacity="0.9"/>
+    <rect x="2" y="22" width="21" height="56" rx="2" fill="#e3f2fd"/>
+    
+    <!-- Water -->
+    <rect x="3" y="30" width="19" height="45" fill="#4facfe" opacity="0.7"/>
+    
+    <!-- Cap -->
+    <rect x="5" y="10" width="15" height="15" fill="#2c3e50"/>
+    <rect x="7" y="12" width="11" height="11" fill="#34495e"/>
+    
+    <!-- Sports Label -->
+    <rect x="5" y="40" width="15" height="8" fill="white" opacity="0.8"/>
+    <rect x="6" y="41" width="13" height="6" fill="#ff6b6b"/>
+  </g>
+  
+  <!-- Backpack -->
+  <g transform="translate(250, 350)">
+    <!-- Backpack Body -->
+    <rect x="0" y="20" width="40" height="50" rx="5" fill="#2c3e50"/>
+    <rect x="3" y="23" width="34" height="44" rx="3" fill="#34495e"/>
+    
+    <!-- Straps -->
+    <rect x="5" y="25" width="8" height="30" fill="#2c3e50"/>
+    <rect x="27" y="25" width="8" height="30" fill="#2c3e50"/>
+    
+    <!-- Buckles -->
+    <rect x="13" y="30" width="4" height="6" fill="#8d4e00"/>
+    <rect x="33" y="30" width="4" height="6" fill="#8d4e00"/>
+    
+    <!-- Logo -->
+    <circle cx="20" cy="45" r="5" fill="#ff6b6b"/>
+    <circle cx="20" cy="45" r="3" fill="white" opacity="0.8"/>
+  </g>
+  
+  <!-- Travel Suitcase -->
+  <g transform="translate(350, 400)">
+    <!-- Suitcase Body -->
+    <rect x="0" y="20" width="50" height="35" rx="3" fill="#2c3e50"/>
+    <rect x="3" y="23" width="44" height="29" rx="2" fill="#34495e"/>
+    
+    <!-- Handle -->
+    <rect x="20" y="10" width="10" height="15" fill="#8d4e00"/>
+    <rect x="22" y="12" width="6" height="11" fill="#d2691e"/>
+    
+    <!-- Wheels -->
+    <circle cx="10" cy="60" r="5" fill="#2c3e50"/>
+    <circle cx="40" cy="60" r="5" fill="#2c3e50"/>
+    <circle cx="10" cy="60" r="3" fill="#34495e"/>
+    <circle cx="40" cy="60" r="3" fill="#34495e"/>
+    
+    <!-- Lock -->
+    <rect x="35" y="30" width="8" height="6" fill="#8d4e00"/>
+    <rect x="37" y="32" width="4" height="2" fill="#ffd700"/>
+  </g>
+  
+  <!-- Floating Sports Icons -->
+  <g opacity="0.6">
+    <!-- Trophy -->
+    <g transform="translate(50, 200)">
+      <rect x="0" y="20" width="20" height="15" fill="#ffd700"/>
+      <rect x="2" y="22" width="16" height="11" fill="#ffed4e"/>
+      <rect x="8" y="10" width="4" height="15" fill="#ffd700"/>
+      <rect x="5" y="5" width="10" height="8" fill="#ffd700"/>
+    </g>
+    
+    <!-- Medal -->
+    <g transform="translate(400, 250)">
+      <circle cx="15" cy="15" r="12" fill="#ffd700"/>
+      <circle cx="15" cy="15" r="8" fill="#ffed4e"/>
+      <rect x="13" y="25" width="4" height="10" fill="#ffd700"/>
+    </g>
+  </g>
+  
+  <!-- Category Text -->
+  <text x="255" y="550" font-family="Arial, sans-serif" font-size="32" font-weight="bold" fill="white" text-anchor="middle" opacity="0.9">
+    Sports &amp; Travel
+  </text>
+</svg>

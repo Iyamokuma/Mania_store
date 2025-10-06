@@ -1,0 +1,67 @@
+[04-Oct-2025 10:18:46 Europe/Berlin] Cart POST request: {"action":"add","product_id":35,"quantity":1,"size":null,"color":null,"session_id":"cart_vy4wagno3"}
+[04-Oct-2025 10:18:46 Europe/Berlin] Adding to cart - Product: 35, Session: cart_vy4wagno3, Size: NULL, Color: NULL
+[04-Oct-2025 10:18:46 Europe/Berlin] Cart Error: SQLSTATE[HY093]: Invalid parameter number
+[04-Oct-2025 10:18:46 Europe/Berlin] Cart Error Stack Trace: #0 C:\xampp\htdocs\casmart-master\config\database.php(54): PDOStatement->execute()
+#1 C:\xampp\htdocs\casmart-master\config\database.php(63): Database->execute()
+#2 C:\xampp\htdocs\casmart-master\api\cart.php(143): Database->single()
+#3 {main}
+[04-Oct-2025 10:47:55 Europe/Berlin] Cart POST request: {"action":"add","product_id":33,"quantity":1,"session_id":null}
+[04-Oct-2025 10:47:55 Europe/Berlin] Adding to cart - Product: 33, Session: rseqqv19msopc55oltfav8o7mt, Size: NULL, Color: NULL
+[04-Oct-2025 10:47:55 Europe/Berlin] Cart Error: SQLSTATE[HY093]: Invalid parameter number
+[04-Oct-2025 10:47:55 Europe/Berlin] Cart Error Stack Trace: #0 C:\xampp\htdocs\casmart-master\config\database.php(54): PDOStatement->execute()
+#1 C:\xampp\htdocs\casmart-master\config\database.php(63): Database->execute()
+#2 C:\xampp\htdocs\casmart-master\api\cart.php(143): Database->single()
+#3 {main}
+[04-Oct-2025 10:52:54 Europe/Berlin] Cart POST request: {"action":"add","product_id":33,"quantity":1,"session_id":null}
+[04-Oct-2025 10:52:54 Europe/Berlin] Adding to cart - Product: 33, Session: rseqqv19msopc55oltfav8o7mt, Size: NULL, Color: NULL
+[04-Oct-2025 10:52:54 Europe/Berlin] Cart Error: SQLSTATE[HY093]: Invalid parameter number
+[04-Oct-2025 10:52:54 Europe/Berlin] Cart Error Stack Trace: #0 C:\xampp\htdocs\casmart-master\config\database.php(54): PDOStatement->execute()
+#1 C:\xampp\htdocs\casmart-master\config\database.php(63): Database->execute()
+#2 C:\xampp\htdocs\casmart-master\api\cart.php(143): Database->single()
+#3 {main}
+[04-Oct-2025 10:53:01 Europe/Berlin] Cart POST request: {"action":"add","product_id":33,"quantity":1,"session_id":null}
+[04-Oct-2025 10:53:01 Europe/Berlin] Adding to cart - Product: 33, Session: rseqqv19msopc55oltfav8o7mt, Size: NULL, Color: NULL
+[04-Oct-2025 10:53:01 Europe/Berlin] Cart Error: SQLSTATE[HY093]: Invalid parameter number
+[04-Oct-2025 10:53:01 Europe/Berlin] Cart Error Stack Trace: #0 C:\xampp\htdocs\casmart-master\config\database.php(54): PDOStatement->execute()
+#1 C:\xampp\htdocs\casmart-master\config\database.php(63): Database->execute()
+#2 C:\xampp\htdocs\casmart-master\api\cart.php(143): Database->single()
+#3 {main}
+[04-Oct-2025 10:55:35 Europe/Berlin] Cart POST request: {"action":"add","product_id":33,"quantity":1,"size":null,"color":null,"session_id":"cart_divapu4er"}
+[04-Oct-2025 10:55:35 Europe/Berlin] Adding to cart - Product: 33, Session: cart_divapu4er, Size: NULL, Color: NULL
+[04-Oct-2025 10:55:35 Europe/Berlin] Cart Error: SQLSTATE[HY093]: Invalid parameter number
+[04-Oct-2025 10:55:35 Europe/Berlin] Cart Error Stack Trace: #0 C:\xampp\htdocs\casmart-master\config\database.php(54): PDOStatement->execute()
+#1 C:\xampp\htdocs\casmart-master\api\cart.php(172): Database->execute()
+#2 {main}
+[04-Oct-2025 10:55:41 Europe/Berlin] Cart POST request: {"action":"add","product_id":33,"quantity":1,"size":null,"color":null,"session_id":"cart_divapu4er"}
+[04-Oct-2025 10:55:41 Europe/Berlin] Adding to cart - Product: 33, Session: cart_divapu4er, Size: NULL, Color: NULL
+[04-Oct-2025 10:55:41 Europe/Berlin] Cart Error: SQLSTATE[HY093]: Invalid parameter number
+[04-Oct-2025 10:55:41 Europe/Berlin] Cart Error Stack Trace: #0 C:\xampp\htdocs\casmart-master\config\database.php(54): PDOStatement->execute()
+#1 C:\xampp\htdocs\casmart-master\api\cart.php(172): Database->execute()
+#2 {main}
+[04-Oct-2025 10:55:45 Europe/Berlin] Cart POST request: {"action":"add","product_id":33,"quantity":1,"size":null,"color":null,"session_id":"cart_divapu4er"}
+[04-Oct-2025 10:55:45 Europe/Berlin] Adding to cart - Product: 33, Session: cart_divapu4er, Size: NULL, Color: NULL
+[04-Oct-2025 10:55:45 Europe/Berlin] Cart Error: SQLSTATE[HY093]: Invalid parameter number
+[04-Oct-2025 10:55:45 Europe/Berlin] Cart Error Stack Trace: #0 C:\xampp\htdocs\casmart-master\config\database.php(54): PDOStatement->execute()
+#1 C:\xampp\htdocs\casmart-master\api\cart.php(172): Database->execute()
+#2 {main}
+[04-Oct-2025 10:58:12 Europe/Berlin] Cart POST request: {"action":"add","product_id":33,"quantity":1,"size":null,"color":null,"session_id":"cart_divapu4er"}
+[04-Oct-2025 10:58:12 Europe/Berlin] Adding to cart - Product: 33, Session: cart_divapu4er, Size: NULL, Color: NULL
+[04-Oct-2025 11:18:17 Europe/Berlin] Cart POST request: {"action":"add","product_id":33,"quantity":1,"size":null,"color":null,"session_id":"cart_divapu4er"}
+[04-Oct-2025 11:18:17 Europe/Berlin] Adding to cart - Product: 33, Session: cart_divapu4er, Size: NULL, Color: NULL
+[04-Oct-2025 15:46:46 Europe/Berlin] Cart POST request: {"action":"add","product_id":35,"quantity":1,"size":null,"color":null,"session_id":"cart_vy4wagno3"}
+[04-Oct-2025 15:46:46 Europe/Berlin] Adding to cart - Product: 35, Session: cart_vy4wagno3, Size: NULL, Color: NULL
+[04-Oct-2025 15:55:10 Europe/Berlin] Cart POST request: {"action":"add","product_id":35,"quantity":1,"size":null,"color":null,"session_id":"cart_vy4wagno3"}
+[04-Oct-2025 15:55:10 Europe/Berlin] Adding to cart - Product: 35, Session: cart_vy4wagno3, Size: NULL, Color: NULL
+[04-Oct-2025 16:58:45 Europe/Berlin] Cart POST request: {"action":"add","product_id":36,"quantity":1,"size":null,"color":null,"session_id":"cart_vy4wagno3"}
+[04-Oct-2025 16:58:45 Europe/Berlin] Adding to cart - Product: 36, Session: cart_vy4wagno3, Size: NULL, Color: NULL
+[04-Oct-2025 16:59:34 Europe/Berlin] Cart POST request: {"action":"add","product_id":36,"quantity":1,"size":null,"color":null,"session_id":"cart_ku8bx1ew3"}
+[04-Oct-2025 16:59:34 Europe/Berlin] Adding to cart - Product: 36, Session: cart_ku8bx1ew3, Size: NULL, Color: NULL
+[04-Oct-2025 17:02:18 Europe/Berlin] Cart POST request: {"action":"add","product_id":36,"quantity":1,"size":null,"color":null,"session_id":"cart_ku8bx1ew3"}
+[04-Oct-2025 17:02:18 Europe/Berlin] Adding to cart - Product: 36, Session: cart_ku8bx1ew3, Size: NULL, Color: NULL
+[04-Oct-2025 17:08:31 Europe/Berlin] Cart POST request: {"action":"add","product_id":36,"quantity":1,"size":null,"color":null,"session_id":"cart_la4f9uhtb"}
+[04-Oct-2025 17:08:31 Europe/Berlin] Adding to cart - Product: 36, Session: cart_la4f9uhtb, Size: NULL, Color: NULL
+[04-Oct-2025 17:12:53 Europe/Berlin] Cart POST request: {"action":"update","product_id":36,"quantity":1,"session_id":"cart_ku8bx1ew3","user_id":3}
+[04-Oct-2025 17:12:56 Europe/Berlin] Cart POST request: {"action":"update","product_id":36,"quantity":0,"session_id":"cart_ku8bx1ew3","user_id":3}
+[04-Oct-2025 17:12:57 Europe/Berlin] Cart POST request: {"action":"remove","product_id":36,"session_id":"cart_ku8bx1ew3","user_id":3}
+[04-Oct-2025 17:13:05 Europe/Berlin] Cart POST request: {"action":"add","product_id":36,"quantity":1,"size":null,"color":null,"session_id":"cart_ku8bx1ew3","user_id":3}
+[04-Oct-2025 17:13:05 Europe/Berlin] Adding to cart - Product: 36, Session: cart_ku8bx1ew3, Size: NULL, Color: NULL

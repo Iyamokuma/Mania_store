@@ -1,0 +1,165 @@
+<svg width="510" height="600" viewBox="0 0 510 600" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="homeGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#ffecd2;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#fcb69f;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#ffecd2;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="couchGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#8d4e00;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#d2691e;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="510" height="600" fill="url(#homeGradient)"/>
+  
+  <!-- Decorative Elements -->
+  <g opacity="0.3">
+    <circle cx="80" cy="80" r="30" fill="white"/>
+    <circle cx="420" cy="120" r="25" fill="white"/>
+    <circle cx="100" cy="500" r="20" fill="white"/>
+    <circle cx="400" cy="480" r="35" fill="white"/>
+  </g>
+  
+  <!-- House -->
+  <g transform="translate(150, 100)">
+    <!-- House Base -->
+    <rect x="0" y="80" width="120" height="80" fill="#8d4e00"/>
+    <rect x="5" y="85" width="110" height="70" fill="#d2691e"/>
+    
+    <!-- Roof -->
+    <path d="M-10 80 L60 20 L130 80 Z" fill="#2c3e50"/>
+    <path d="M0 80 L60 30 L120 80 Z" fill="#34495e"/>
+    
+    <!-- Door -->
+    <rect x="45" y="120" width="20" height="40" fill="#2c3e50"/>
+    <rect x="47" y="122" width="16" height="36" fill="#34495e"/>
+    <circle cx="60" cy="140" r="2" fill="white"/>
+    
+    <!-- Windows -->
+    <rect x="15" y="100" width="20" height="20" fill="#87ceeb" opacity="0.8"/>
+    <rect x="85" y="100" width="20" height="20" fill="#87ceeb" opacity="0.8"/>
+    
+    <!-- Window Frames -->
+    <rect x="15" y="100" width="20" height="20" fill="none" stroke="#2c3e50" stroke-width="2"/>
+    <rect x="85" y="100" width="20" height="20" fill="none" stroke="#2c3e50" stroke-width="2"/>
+    <line x1="25" y1="100" x2="25" y2="120" stroke="#2c3e50" stroke-width="2"/>
+    <line x1="95" y1="100" x2="95" y2="120" stroke="#2c3e50" stroke-width="2"/>
+    <line x1="15" y1="110" x2="35" y2="110" stroke="#2c3e50" stroke-width="2"/>
+    <line x1="85" y1="110" x2="105" y2="110" stroke="#2c3e50" stroke-width="2"/>
+  </g>
+  
+  <!-- Couch -->
+  <g transform="translate(80, 300)">
+    <!-- Couch Base -->
+    <rect x="0" y="40" width="80" height="40" fill="url(#couchGradient)"/>
+    <rect x="5" y="45" width="70" height="30" fill="#8d4e00"/>
+    
+    <!-- Backrest -->
+    <rect x="0" y="20" width="80" height="25" fill="url(#couchGradient)"/>
+    <rect x="5" y="25" width="70" height="15" fill="#8d4e00"/>
+    
+    <!-- Armrests -->
+    <rect x="-5" y="20" width="10" height="60" fill="url(#couchGradient)"/>
+    <rect x="75" y="20" width="10" height="60" fill="url(#couchGradient)"/>
+    
+    <!-- Cushions -->
+    <rect x="10" y="15" width="25" height="15" fill="#ff6b6b" rx="3"/>
+    <rect x="45" y="15" width="25" height="15" fill="#ff6b6b" rx="3"/>
+  </g>
+  
+  <!-- Table -->
+  <g transform="translate(200, 350)">
+    <!-- Table Top -->
+    <rect x="0" y="0" width="60" height="40" fill="#8d4e00"/>
+    <rect x="2" y="2" width="56" height="36" fill="#d2691e"/>
+    
+    <!-- Table Legs -->
+    <rect x="5" y="40" width="5" height="30" fill="#2c3e50"/>
+    <rect x="50" y="40" width="5" height="30" fill="#2c3e50"/>
+    <rect x="25" y="40" width="5" height="30" fill="#2c3e50"/>
+    
+    <!-- Table Items -->
+    <circle cx="15" cy="15" r="8" fill="white" opacity="0.9"/>
+    <circle cx="15" cy="15" r="6" fill="#ff6b6b"/>
+    <rect x="35" y="10" width="15" height="20" fill="white" opacity="0.9"/>
+    <rect x="37" y="12" width="11" height="16" fill="#54a0ff"/>
+  </g>
+  
+  <!-- Lamp -->
+  <g transform="translate(350, 200)">
+    <!-- Lamp Base -->
+    <rect x="0" y="60" width="20" height="40" fill="#2c3e50"/>
+    <rect x="2" y="62" width="16" height="36" fill="#34495e"/>
+    
+    <!-- Lamp Post -->
+    <rect x="8" y="40" width="4" height="25" fill="#2c3e50"/>
+    
+    <!-- Lamp Shade -->
+    <ellipse cx="10" cy="35" rx="15" ry="8" fill="#ff6b6b"/>
+    <ellipse cx="10" cy="32" rx="12" ry="6" fill="#ff8a80"/>
+    
+    <!-- Light Rays -->
+    <g opacity="0.6">
+      <line x1="10" y1="27" x2="10" y2="15" stroke="#ffd700" stroke-width="2"/>
+      <line x1="5" y1="30" x2="0" y2="20" stroke="#ffd700" stroke-width="1"/>
+      <line x1="15" y1="30" x2="20" y2="20" stroke="#ffd700" stroke-width="1"/>
+    </g>
+  </g>
+  
+  <!-- Plant -->
+  <g transform="translate(100, 200)">
+    <!-- Pot -->
+    <rect x="0" y="40" width="30" height="25" fill="#8d4e00"/>
+    <rect x="2" y="42" width="26" height="21" fill="#d2691e"/>
+    
+    <!-- Plant Stems -->
+    <line x1="15" y1="40" x2="15" y2="20" stroke="#00d4aa" stroke-width="3"/>
+    <line x1="12" y1="35" x2="8" y2="25" stroke="#00d4aa" stroke-width="2"/>
+    <line x1="18" y1="35" x2="22" y2="25" stroke="#00d4aa" stroke-width="2"/>
+    
+    <!-- Leaves -->
+    <ellipse cx="15" cy="15" rx="8" ry="4" fill="#00d4aa"/>
+    <ellipse cx="10" cy="25" rx="6" ry="3" fill="#00d4aa"/>
+    <ellipse cx="20" cy="25" rx="6" ry="3" fill="#00d4aa"/>
+  </g>
+  
+  <!-- Books -->
+  <g transform="translate(300, 400)">
+    <!-- Book Stack -->
+    <rect x="0" y="20" width="40" height="5" fill="#ff6b6b"/>
+    <rect x="0" y="25" width="40" height="5" fill="#54a0ff"/>
+    <rect x="0" y="30" width="40" height="5" fill="#ffd700"/>
+    <rect x="0" y="35" width="40" height="5" fill="#00d4aa"/>
+    
+    <!-- Book Spines -->
+    <rect x="0" y="20" width="2" height="20" fill="#2c3e50"/>
+    <rect x="38" y="20" width="2" height="20" fill="#2c3e50"/>
+  </g>
+  
+  <!-- Rug -->
+  <g transform="translate(180, 450)">
+    <ellipse cx="40" cy="20" rx="50" ry="15" fill="#ff6b6b" opacity="0.8"/>
+    <ellipse cx="40" cy="20" rx="45" ry="12" fill="#ff8a80" opacity="0.9"/>
+    
+    <!-- Pattern -->
+    <circle cx="25" cy="15" r="3" fill="white" opacity="0.6"/>
+    <circle cx="55" cy="15" r="3" fill="white" opacity="0.6"/>
+    <circle cx="40" cy="25" r="3" fill="white" opacity="0.6"/>
+  </g>
+  
+  <!-- Floating Home Icons -->
+  <g opacity="0.6">
+    <!-- Heart -->
+    <path d="M50 150 Q45 145 40 150 Q35 155 40 160 Q45 165 50 170 Q55 165 60 160 Q65 155 60 150 Q55 145 50 150 Z" fill="white"/>
+    
+    <!-- Star -->
+    <path d="M400 100 L405 90 L410 100 L420 100 L412 107 L415 117 L405 112 L395 117 L398 107 L390 100 L400 100 Z" fill="white"/>
+  </g>
+  
+  <!-- Category Text -->
+  <text x="255" y="550" font-family="Arial, sans-serif" font-size="32" font-weight="bold" fill="white" text-anchor="middle" opacity="0.9">
+    Home &amp; Living
+  </text>
+</svg>
